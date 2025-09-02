@@ -1,0 +1,97 @@
+{
+  "name": "Russian Doll Deck",
+  "cards": [
+   {
+      "q": "Paris",
+      "a": "insane"
+    },
+    {
+      "q": "Tokyo",
+      "a": "really"
+    },
+    {
+      "q": "Cairo",
+      "a": "older"
+    },
+    {
+      "q": "Rome",
+      "a": "wander"
+    },
+    {
+      "q": "Sydney",
+      "a": "Scream"
+    },
+    {
+      "q": "Rio",
+      "a": "stretch"
+    },
+    {
+      "q": "Shanghai",
+      "a": "border"
+    },
+    {
+      "q": "Dubai",
+      "a": "furious"
+    },
+    {
+      "q": "Venice",
+      "a": "sinking"
+    },
+    {
+      "q": "Florence",
+      "a": "shoes"
+    },
+    {
+      "q": "Italian city",
+      "a": "cheesy"
+    },
+    {
+      "q": "Barcelona",
+      "a": "family"
+    },
+    {
+      "q": "Spanish City",
+      "a": "bask"
+    },
+    {
+      "q": "Nordic/Swiss",
+      "a": "saga"
+    },
+    {
+      "q": "London",
+      "a": "pound"
+    },
+    {
+      "q": "Greece",
+      "a": "sandy"
+    },
+    {
+      "q": "Asian country",
+      "a": "noodle"
+    },
+    {
+      "q": "South America/Jungle",
+      "a": "leave"
+    },
+    {
+      "q": "Mexico/Central",
+      "a": "ruined"
+    },
+    {
+      "q": "Middle Easter",
+      "a": "More"
+    },
+    {
+      "q": "Eastern Europe",
+      "a": "check"
+    },
+    {
+      "q": "Tropical",
+      "a": "Relax"
+    },
+    {
+      "q": "Pub",
+      "a": "public"
+    }
+  ]
+}
